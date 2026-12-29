@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  formula:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+    steps:
+      - name: Set up Homebrew and this tap
+        uses: Homebrew/actions/setup-homebrew@main
+      - name: Install
+        run: brew install tupleyai/tap/tupley
+      - name: The installed program reports the version of the formula
+        run: |
+          "$(brew --prefix)/bin/tupley" version
+          brew test tupleyai/tap/tupley
+      - name: Audit
+        run: brew audit --strict tupleyai/tap/tupley
