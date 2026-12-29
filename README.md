@@ -37,8 +37,9 @@ no longer need them.
 ## What has been run
 
 `brew install`, `brew test` and `brew audit --strict` on an Apple silicon Mac, for
-v0.2.1. The workflow in this repository repeats them on GitHub's runners on every
-change; its result is the badge below. Linux on arm64 has not been run by us.
+v0.2.1. The workflow in this repository repeats them on GitHub's runners (Linux x86-64
+and Apple silicon macOS) on every change; its result is the badge below. Homebrew on an
+Intel Mac and on Linux arm64 has not been run by us.
 
 [![CI](https://github.com/tupleyai/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/tupleyai/homebrew-tap/actions/workflows/ci.yml)
 
