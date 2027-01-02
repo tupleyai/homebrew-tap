@@ -1,28 +1,28 @@
 class Tupley < Formula
   desc "Undo for coding agents, even for what they did in bash"
   homepage "https://tupley.ai"
-  version "0.3.2"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://dl.tupley.ai/v0.3.2/tupley_darwin_arm64"
-      sha256 "94b4d6f03b8c19e28a5452ebec1f513a1c5c91996529d9b4e1471546df876469"
+      url "https://dl.tupley.ai/v0.4.0/tupley_darwin_arm64"
+      sha256 "69e7ed4f9e1615c933a43286a4113105c395b241b89a8688ea2fd8762730485b"
     end
     on_intel do
-      url "https://dl.tupley.ai/v0.3.2/tupley_darwin_amd64"
-      sha256 "735f63005bd04c43e9a02c78fbf1a02b8cd6044d244f58c7a85fdc57d04fcb6f"
+      url "https://dl.tupley.ai/v0.4.0/tupley_darwin_amd64"
+      sha256 "e3f318d594dd6da0867a1bd1ade92f3b284f5f2f0617374b721aa52f2b1c8f37"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.tupley.ai/v0.3.2/tupley_linux_arm64"
-      sha256 "d90463557ec00bc6f941164d6d8fdf037e18eb1e065d9967fdd38f7bc19d0cab"
+      url "https://dl.tupley.ai/v0.4.0/tupley_linux_arm64"
+      sha256 "b01fe917439993673e5f595e961ef6faa7b4c6013b2cf26a8db0ef515d76ab62"
     end
     on_intel do
-      url "https://dl.tupley.ai/v0.3.2/tupley_linux_amd64"
-      sha256 "7c130c919f20ce6004dfd8fb121733ea8268b22df6a73b9f00cd6443d9f10393"
+      url "https://dl.tupley.ai/v0.4.0/tupley_linux_amd64"
+      sha256 "8b140013f5bc76c1494148e273eb86202b4df148ccf7935c9a65f4f6e337938a"
     end
   end
 
